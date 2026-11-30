@@ -20,5 +20,14 @@
   "homepage": "https://github.com/GustavoHaziel1/PRMO#readme",
   "devDependencies": {
     "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "crypto": "^1.0.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "nodemailer": "^10.6.2",
+    "pg": "^8.23.1"
   }
 }
